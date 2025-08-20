@@ -13,12 +13,19 @@
 	<Property Name="Provider_ColorTextHeader" Type="UInt">0</Property>
 	<Property Name="Provider_HeaderString" Type="Str">Modbus</Property>
 	<Item Name="Typedefs" Type="Folder">
-		<Item Name="MB COILS.ctl" Type="VI" URL="../MB COILS.ctl"/>
-		<Item Name="MB DISCKRETE.ctl" Type="VI" URL="../MB DISCKRETE.ctl"/>
-		<Item Name="MB HOLDING.ctl" Type="VI" URL="../MB HOLDING.ctl"/>
-		<Item Name="MB INPUT.ctl" Type="VI" URL="../MB INPUT.ctl"/>
+		<Item Name="All Data.ctl" Type="VI" URL="../All Data.ctl"/>
+		<Item Name="COILS.ctl" Type="VI" URL="../COILS.ctl"/>
+		<Item Name="DISCKRETE.ctl" Type="VI" URL="../DISCKRETE.ctl"/>
+		<Item Name="HOLDING.ctl" Type="VI" URL="../HOLDING.ctl"/>
+		<Item Name="INPUT.ctl" Type="VI" URL="../INPUT.ctl"/>
 	</Item>
 	<Item Name="Example.vi" Type="VI" URL="../Example.vi"/>
-	<Item Name="Master.lvclass" Type="LVClass" URL="../Master.lvclass"/>
-	<Item Name="Slave.lvclass" Type="LVClass" URL="../Slave.lvclass"/>
+	<Item Name="Read Coils.vim" Type="VI" URL="../Read Coils.vim"/>
+	<Item Name="Read Discrete.vim" Type="VI" URL="../Read Discrete.vim"/>
+	<Item Name="Read Holdings.vim" Type="VI" URL="../Read Holdings.vim"/>
+	<Item Name="Read Inputs.vim" Type="VI" URL="../Read Inputs.vim"/>
+	<Item Name="Write Coil.vim" Type="VI" URL="../Write Coil.vim"/>
+	<Item Name="Write Discrete.vim" Type="VI" URL="../Write Discrete.vim"/>
+	<Item Name="Write Holding.vim" Type="VI" URL="../Write Holding.vim"/>
+	<Item Name="Write Inputs.vim" Type="VI" URL="../Write Inputs.vim"/>
 </Library>
